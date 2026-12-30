@@ -3,7 +3,7 @@ torch>=2.0
 transformers>=4.40
 huggingface-hub>=0.20
 numpy>=1.24
-mcp>=1.0
+mcp>=1.0,<2
 
 # Optional: small/fast ONNX detector (`--model light`)
 # pip install onnxruntime
